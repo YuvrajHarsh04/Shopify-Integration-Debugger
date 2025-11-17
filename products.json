@@ -1,0 +1,20 @@
+[
+    {
+        "id": "product1",
+        "title": "Minimal White T-Shirt",
+        "price": 499,
+        "image": "https://picsum.photos/300/300?1"
+    },
+    {
+        "id": "product2",
+        "title": "Classic Black T-Shirt",
+        "price": 599,
+        "image": "https://picsum.photos/300/300?2"
+    },
+    {
+        "id": "product3",
+        "title": "Denim Jacket",
+        "price": 1299,
+        "image": "https://picsum.photos/300/300?3"
+    }
+]
